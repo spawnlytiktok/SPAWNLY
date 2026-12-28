@@ -5,12 +5,12 @@
 Site and download: https://launcher.spawnly.workers.dev
 
 - Games: The Last of Us Part II and The Last of Us Part I, on PC (Steam)
-- Windows 10 and 11, free, five gifts per table
+- Windows 10 and 11, entirely free, no limit
 - Needs [TikFinity](https://tikfinity.zerody.one/), free
 
 ## Français
 
-Un cadeau sur ton live TikTok, et un ennemi ou un allié apparaît dans ton jeu. SPAWNLY installe le mod, relie ton live et te laisse choisir quel cadeau fait quoi. Gratuit, cinq cadeaux par table.
+Un cadeau sur ton live TikTok, et un ennemi ou un allié apparaît dans ton jeu. SPAWNLY installe le mod, relie ton live et te laisse choisir quel cadeau fait quoi. Entièrement gratuit, sans limite.
 
 ## Contact
 
